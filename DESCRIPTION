@@ -1,0 +1,64 @@
+Package: ggcor
+Type: Package
+Title: Extended Tools for Correlation Analysis and Visualization
+Version: 1.0.0
+Authors@R: person(given = "Houyun",
+          family = "Huang",
+          role = c("aut", "cre"),
+          email = "houyunhuang@163.com")
+Maintainer: Houyun Huang <houyunhuang@163.com>
+Description: The 'ggcor' package can be used to visualize simply and directly a
+    matrix heatmap based on 'ggplot2'. It provides a solution for reordering the 
+    correlation matrix, displaying the different significance level on the plot and 
+    other details. The most important parts, it also provides a graphical display of 
+    any correlation analysis and their combination (such as Mantel test, Partial 
+    correlation analysis, and so on).
+License: GPL-2
+URL: https://github.com/Hy4m/ggcor
+BugReports: https://github.com/Hy4m/ggcor/issues
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: 
+    cli,
+    dplyr,
+    ggplot2 (>= 4.0.0),
+    glue,
+    grid,
+    igraph,
+    lifecycle,
+    rlang,
+    purrr (>= 1.1.0),
+    tidygraph,
+    scales,
+    stats,
+    utils,
+    withr,
+    vctrs,
+    S7
+Suggests:
+    testthat (>= 3.0.0),
+    ade4,
+    FD,
+    legendry,
+    ggtext,
+    Hmisc,
+    knitr,
+    picante,
+    psych,
+    relaimpo,
+    rfPermute,
+    WGCNA,
+    vegan,
+    multtest,
+    lme4,
+    gam.hp,
+    glmm.hp,
+    lmerTest,
+    mgcv,
+    packcircles,
+    tibble
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Config/testthat/edition: 3
+NeedsCompilation: no
+Packaged: 2024-07-28 15:27:01 UTC; houyun
